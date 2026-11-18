@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Simulador de vuelo de un cohete genérico (masa puntual 2D) con copiloto que traduce especificaciones a llamadas de tools." />
+    <title>Copiloto aero · simulador de cohete</title>
+    <script>
+      // Tema antes del primer render: preferencia guardada o la del sistema.
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem("copiloto-theme"); } catch (e) {}
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

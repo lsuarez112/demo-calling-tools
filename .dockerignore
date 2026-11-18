@@ -1,0 +1,29 @@
+# Dependencias y builds locales (se regeneran dentro de la imagen)
+**/node_modules
+**/dist
+**/*.tsbuildinfo
+**/coverage
+
+# Secretos: el .env solo existe en el servidor y entra por env_file, no por la imagen
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Git, CI y editor
+.git
+.gitignore
+.github
+.vscode
+.claude
+
+# No hacen falta en la imagen
+*.zip
+*.log
+demo-template
+NUEVA-DEMO.md
+CLAUDE.md
+README.md
+Dockerfile
+.dockerignore
+docker-compose.yml
